@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bgc {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/chatbg.png');
+    background-size: cover;
+    height: 100vh;
+}
+
+.mainhead {
+    text-align: center;
+    background-color: #323f4b;
+    font-family: Roboto;
+    color: #ffffff;
+
+}
+
+.caard {
+    color: #ffffff;
+}
+.pad {
+    padding: 20px;
+}
+.rightcurve {
+    border-radius: 10px 10px 1px 10px;
+    width: 50vw;
+    align-self: flex-end;
+}
+.leftcurve {
+    border-radius: 10px 10px 10px 0px;
+    width: 50vw;
+    align-self: flex-start;
+}
+.paad {
+    padding: 10px;
+}
